@@ -27,6 +27,12 @@ where the conditions are alternatives. Remove $-964467,-2646,-2,0,25,27,1024$. F
 
 The [rank-two proof and scope](RANK-TWO.md), [unified theorem](BoydCover/EveryChart.lean) and [base-change note](TOWERS.md) give the details. The class group and higher division field consequences are written arguments. The abstract scalar base-change theorem in Lean has explicit representation hypotheses.
 
+## The additional unramified class and composita
+
+The same unramified extensions also exist for $m\equiv729\bmod2187$. This brings the total to **93 residue classes** modulo $2187$, with the same finite exceptions. Complete splitting above three is asserted for the first 92 classes. In particular, for every positive integer $k>5$, $k\ne32$, with $k\equiv0,\pm5\bmod27$, the rank-two unramified extension exists at $m=k^2$. This is a family of density $1/9$ in $k$.
+
+See [the additional inertia proof](INERTIA.md) and [the unified degree-nine and degree-three results](BoydCover/PositiveDensity.lean). The [compositum argument](COMPOSITA.md) gives independent quotients under explicit prime conditions. The formal separation lemma assumes the indicated Galois automorphisms. The construction of these automorphisms by local ramification theory and the class-group conclusions are written arguments.
+
 ## Galois action and twist
 
 For every nonsingular integral parameter the four directions are a single Galois orbit. In the irreducible case the Galois action on the nine roots is **doubly transitive**. At the six regular exceptional integers the factorization is a rational linear factor times an irreducible octic. The [extended proof guide](EXTENSIONS.md) also describes the bijection to the three-division coordinates, the exact discriminant square class on each direction, the map to the ABLR model and the integral Milnor symbol identity. The last two finite-group comparison statements have explicit input hypotheses.

@@ -4,7 +4,8 @@ import BoydCover.LocalGlobal
 import BoydCover.AxisDegree
 import BoydCover.Symbol
 import BoydCover.Projective
-import BoydCover.ScalarTower
+import BoydCover.MultiField
+import BoydCover.Progressions
 
 #print axioms CubicThue.classify_cone
 #print axioms CubicThue.solve_one
@@ -98,3 +99,14 @@ import BoydCover.ScalarTower
 #print axioms CoverPlane.all_classes
 #print axioms CoverPlane.central_degree
 #print axioms CoverPlane.tower_degree
+#print axioms CoverPlane.Triple.wild
+#print axioms CoverPlane.Triple.unramified
+#print axioms CoverPlane.full_unram
+#print axioms CoverPlane.ninety_three
+#print axioms CoverPlane.safe_square
+#print axioms CoverPlane.square_local
+#print axioms CoverPlane.positive_k
+#print axioms CoverPlane.independent_moves
+#print axioms CoverPlane.factor_degree
+#print axioms CoverPlane.joint_squares
+#print axioms CoverPlane.progressions

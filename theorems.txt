@@ -90,3 +90,14 @@ CoverPlane.all_decomp_general
 CoverPlane.all_classes
 CoverPlane.central_degree
 CoverPlane.tower_degree
+CoverPlane.Triple.wild
+CoverPlane.Triple.unramified
+CoverPlane.full_unram
+CoverPlane.ninety_three
+CoverPlane.safe_square
+CoverPlane.square_local
+CoverPlane.positive_k
+CoverPlane.independent_moves
+CoverPlane.factor_degree
+CoverPlane.joint_squares
+CoverPlane.progressions
