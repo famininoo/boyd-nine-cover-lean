@@ -1,6 +1,9 @@
 import BoydCover.Normalized
 import BoydCover.Small
 import BoydCover.LocalGlobal
+import BoydCover.AxisDegree
+import BoydCover.Symbol
+import BoydCover.Projective
 
 #print axioms CubicThue.classify_cone
 #print axioms CubicThue.solve_one
@@ -38,3 +41,27 @@ import BoydCover.LocalGlobal
 #print axioms CoverPlane.local_unique
 #print axioms CoverPlane.local_iff
 #print axioms CoverPlane.gap25
+#print axioms CoverPlane.Axis.map_direction
+#print axioms CoverPlane.Axis.map_axes
+#print axioms CoverPlane.Axis.character
+#print axioms CoverPlane.dir_trans
+#print axioms CoverPlane.double_trans
+#print axioms CoverPlane.other_eight
+#print axioms CoverPlane.nine_lower
+#print axioms CoverPlane.dir_lower
+#print axioms CoverPlane.octic
+#print axioms CoverPlane.Axis.axis_lower
+#print axioms CoverPlane.Axis.quotient_sqrt
+#print axioms MahlerTwist.untwist
+#print axioms MahlerTwist.image
+#print axioms MahlerTwist.quotient_X
+#print axioms MahlerTwist.involution
+#print axioms MahlerTwist.translate
+#print axioms MahlerTwist.param
+#print axioms MahlerTwist.param_model
+#print axioms MahlerTwist.Good.laurent
+#print axioms MahlerTwist.Good.coordinates
+#print axioms MahlerTwist.Good.to_ablr
+#print axioms MahlerTwist.symbol_pullback
+#print axioms AffineComparison.unique_up_to_sign
+#print axioms AffineComparison.same_fixed_sets

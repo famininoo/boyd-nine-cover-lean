@@ -41,7 +41,7 @@ private def closure (env : Kernel.Environment) (targets : Array Name) :
         unless [`propext, `Classical.choice, `Quot.sound].contains n do
           throw (IO.userError s!"unexpected axiom {n}")
         axioms := axioms.insert n
-      if [`Wide,`Nine,`CubicThue,`BoydBelyi,`BoydSquare,`CoverPlane,`LocalNine].any (·.isPrefixOf n) then localCount := localCount + 1
+      if [`Wide,`Nine,`CubicThue,`BoydBelyi,`BoydSquare,`CoverPlane,`LocalNine,`MahlerTwist,`BoydK2,`AffineComparison].any (·.isPrefixOf n) then localCount := localCount + 1
       picked := picked.insert n ci
       for d in dependencies ci do
         if !picked.contains d then next := next.insert d

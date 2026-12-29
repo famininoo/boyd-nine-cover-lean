@@ -14,6 +14,10 @@ $$
 
 Consequently $P_{k^2}$ is irreducible for every integer $k$ outside $0,\pm4,\pm5,\pm32$. The proof constructs the twelve lines of an affine plane directly on the roots. It excludes quadratic, cubic and quartic factors without a search over coefficients. See [the Lean statement](BoydCover/IntegralOrbit.lean) and [the proof](PLANE.md).
 
+## Galois action and twist
+
+For every nonsingular integral parameter the four directions are a single Galois orbit. In the irreducible case the Galois action on the nine roots is **doubly transitive**. At the six regular exceptional integers the factorization is a rational linear factor times an irreducible octic. The [extended proof guide](EXTENSIONS.md) also describes the bijection to the three-division coordinates, the exact discriminant square class on each direction, the map to the ABLR model and the integral Milnor symbol identity. The last two finite-group comparison statements have explicit input hypotheses.
+
 ## Further results
 
 * **Sharp rational denominator bound.** A rational parameter $m$ with a rational preimage has reduced denominator $b^3$. Every prime divisor of $b$ is $1$ or $-1$ modulo $9$. The first nonintegral denominator is $17^3=4913$, realized at $x=2$, $m=746496/4913$. With $m=k^2$, the same assertion for the denominator of $k$ is independently sharp at $x=21/4$, $k=19894/4913$. See [the calculation and table](FIBRES.md), [general parameters](BoydCover/WideClass.lean) and [squares](BoydCover/Small.lean).
