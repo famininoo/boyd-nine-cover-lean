@@ -1,0 +1,125 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+'CubicThue.classify_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.solve_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.solve_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.full_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.degree_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.passport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicThue.root_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.denominator_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.denominator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.sharp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.s_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.denominator_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.denominator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.sharp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.s_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.no_three_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.passport_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wide.passport_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.collinearity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Grid.fixed_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.no_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.integral_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.exceptional_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.integer_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalNine.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalNine.unit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalNine.int_unit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.local_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.gap25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Imported BoydCover, 36 targets
+Reachable declarations 69431, including 758 in the application namespaces
+Reachable axioms [Quot.sound, Classical.choice, propext]
+PASS CubicThue.classify_cone
+PASS CubicThue.solve_one
+PASS CubicThue.solve_three
+PASS CubicThue.full_table
+PASS CubicThue.degree_nine
+PASS CubicThue.passport
+PASS CubicThue.root_mod_nine
+PASS Nine.denominator_split
+PASS Nine.denominator_gap
+PASS Nine.sharp_gap
+PASS Nine.small
+PASS Nine.s_integer
+PASS Wide.denominator_split
+PASS Wide.denominator_gap
+PASS Wide.sharp_gap
+PASS Wide.integral
+PASS Wide.small
+PASS Wide.s_integer
+PASS Wide.no_three_line
+PASS Wide.coordinates
+PASS Wide.passport_small
+PASS Wide.passport_integral
+PASS CoverPlane.collinearity
+PASS CoverPlane.nine
+PASS CoverPlane.Grid.fixed_of_small
+PASS CoverPlane.irreducible
+PASS CoverPlane.no_direction
+PASS CoverPlane.integral_irreducible
+PASS CoverPlane.exceptional_iff
+PASS CoverPlane.integer_squares
+PASS LocalNine.single
+PASS LocalNine.unit_class
+PASS LocalNine.int_unit_class
+PASS CoverPlane.local_unique
+PASS CoverPlane.local_iff
+PASS CoverPlane.gap25
+All selected proofs replayed in the fresh Lean kernel.
+
+SHA-256 digests of Lean files
+
+106f2a62a715476065c0f79ca6106ccad44db98d6f27d84f88949336754ba744  BoydCover/Arch.lean
+8dfee6e9b018747d6e20d1c64a0775de34c966bda6f77337a8b2cea71a6afbc0  BoydCover/BelyiCertificate.lean
+ea2bb364e84269d48aacd6a6aeba944369581d28849b21e48d28ff8185f60d63  BoydCover/BelyiElimination.lean
+9d1a0c1f3d1e7c8cf6d996ccc55c0c7fe5f4d71b2ee7220ed92ad6572fb2e1cc  BoydCover/BelyiParameters.lean
+55debe593c211ce3eaa57e140a0cc7df93a00dccc535381e0af4b25469d7afe1  BoydCover/Classification.lean
+f2aa29303b771e1c51184feb62732d6d746a35b1ac87e9ecef9caf3f5b8e1dc1  BoydCover/Conic.lean
+921a240112a7cf81e4236377f09794df79bf6e984b9e43323767e97a236de987  BoydCover/Cubic.lean
+121835e2832013d2302e02ccb86f0e75ffec6b0863a250f09c76dbc908ab167b  BoydCover/CubRes.lean
+d226a20760308583c640eae14b3a99f8448bbdc590de14a592fbbd5e7d07b7d9  BoydCover/Cyclo.lean
+699958104fe24b2329678b6a6c7446c32b4048a403a50f2a7ce687b48e4f0324  BoydCover/Direction.lean
+f7f4a65200790619f78db76fc186f2d97834626a6b4ea1b5a65640d2ba6c20f7  BoydCover/Grid.lean
+3f863f1ad543b4bc442baf29fd18e2ba0468095b33c837c5d67c372578f9dc6d  BoydCover/Hensel25.lean
+c3cea990d644b9a50b79c3b3ff4e69b87447318911e91dbf3fa366c6ea6ff0a5  BoydCover/Incidence.lean
+d5edce655ee31c01e521b9e4fe28c036eab3ca6271673e2fdaae8218f88f1277  BoydCover/IntegralOrbit.lean
+dad6bf7caa52a4ddaa26e5952a1663d7082f084c6526a340a30a4bfade3720cc  BoydCover/Isogeny.lean
+c3784eb1f6adc25029cba8e5c9e0af02faaa00f86864663ce9aad8b13b98403e  BoydCover/LinePoint.lean
+77f4d966b0fbdf411954f408f15ffccc74360e2393938c4bd1a6d194cbd875e4  BoydCover/Local25.lean
+ece3e38d603728699629c077995468cc5529abaf6b72f35158a5b9cdc63e181d  BoydCover/LocalGlobal.lean
+04d6984313b6d57bcd51f71d404f83a9424d0d05fac8b50d587dd668f40f2ff4  BoydCover/Motion.lean
+77b1fcab8208836ad7ae48bdfc0c2d8f70590207ba4a4644b621dc41e99d8000  BoydCover/Normalize.lean
+2d92722b18c6158ba33d22c16cdaec5b4c63a6d663218885ae6d3d5b64658e34  BoydCover/Normalized.lean
+5055136eb13dd3406206114c4dbc21659b5b0e90455eb506dd203cf8f43e1eec  BoydCover/Orbit.lean
+5e626546c2a71954f97753d0049b4d2539ca42f51418f24f8e74e89daa824849  BoydCover/Pell.lean
+49b20c107bcf49af588cd66453769ee235e36f1350a1c0ab4cadef94d8d1d8bd  BoydCover/Plane.lean
+f476c22a78b5a843d6316f9f00af1474b4162c9bd0ebd2ab2067b27f14989370  BoydCover/Rank.lean
+6cb0d5ee2179d040ded74d8b967a5a1f10f21f86ce6d4068705da75a0f218952  BoydCover/Rational.lean
+878ef74b1d8a84a57cace1234ff5764ffdce303ce692db1a5b35ef022d340ed0  BoydCover/RightTriangle.lean
+1e43eb9d3348b8fef005391fe652dfeb89a97a9b3ab923086877569742c9bfa2  BoydCover/RootSets.lean
+31797a63d478e1f5592f65a64413438d4248a86d9d4d3768362705774b6d1b69  BoydCover/Scale.lean
+4f74547ece29bcfdb4138d27f1ccc51724c06243a19c390a4b04c61c2ba7bc60  BoydCover/Score.lean
+a966208b183be0b4ff8d1027a7caf556cf1db11868860ec0a42a1a5617223c51  BoydCover/Small.lean
+eef1e9d27168f924d335ac49460e155a6e5b873a2a50e8c666fc33688a5cf3b2  BoydCover/SolvedOne.lean
+6ce4327db678479f3b7619d102384c84ad3652d055ddaaf834207d348d8e0804  BoydCover/SolvedThree.lean
+e44b4e8ceed7402e0ca3c09a72f94da4c0c2de937d365587c9a46732da5ca49e  BoydCover/Split.lean
+792e42a61d13ea632f8e969b6fe4628e5da303fd39e60325e2d73aecd8434364  BoydCover/Squares.lean
+9f2469f30160566dfecf9e7914525a282a5ead6484d838fbb2573e509338917a  BoydCover/ThueCertificate.lean
+290774f6623f09474b533842ac62dc12ca8d2d7d2de752f81c84a84dbe271938  BoydCover/Transfer.lean
+1bb1660138c3ae1c9f0ad571e2ec464c458701a294226f4b43ecebdd85b4c535  BoydCover/WideClass.lean
+394e21b9164f989c90923e55b2fb537e0073e0d0905a7582470a821f44eb5f1a  BoydCover/WideNorm.lean
+9cc8192dbd2ddc121bae4078764b1e66c0962621b649ec73cbe4245c9caf1615  BoydCover/WideSplit.lean
+e892b325bc563d4004e1245e253ef67263749c099d4a8eb7fda26b7e7078720a  BoydCover.lean
+a99245a1f1521b4029c9104bce5cd42f4bcea2f9f4af0206f17ed439b3d54421  Verify.lean
