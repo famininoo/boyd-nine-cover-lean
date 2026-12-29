@@ -33,6 +33,8 @@ The same unramified extensions also exist for $m\equiv729\bmod2187$. This brings
 
 See [the additional inertia proof](INERTIA.md) and [the unified degree-nine and degree-three results](BoydCover/PositiveDensity.lean). The [compositum argument](COMPOSITA.md) gives independent quotients under explicit prime conditions. The formal separation lemma assumes the indicated Galois automorphisms. The construction of these automorphisms by local ramification theory and the class-group conclusions are written arguments.
 
+The same 93 classes are **necessary and sufficient for a root over a strictly Henselian valuation ring's fraction field** in the unramified 3-adic setting. The formal theorem assumes that three generates the maximal ideal, the ring is a Henselian $\mathbb Z_3$-algebra and its residue field is algebraically closed. This gives the exact test over the maximal unramified extension of $\mathbb Q_3$. See [the proof](STRICT.md) and [the valuation-ring theorem](BoydCover/Valued.lean).
+
 ## Galois action and twist
 
 For every nonsingular integral parameter the four directions are a single Galois orbit. In the irreducible case the Galois action on the nine roots is **doubly transitive**. At the six regular exceptional integers the factorization is a rational linear factor times an irreducible octic. The [extended proof guide](EXTENSIONS.md) also describes the bijection to the three-division coordinates, the exact discriminant square class on each direction, the map to the ABLR model and the integral Milnor symbol identity. The last two finite-group comparison statements have explicit input hypotheses.

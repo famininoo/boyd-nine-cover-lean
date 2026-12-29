@@ -6,6 +6,7 @@ import BoydCover.Symbol
 import BoydCover.Projective
 import BoydCover.MultiField
 import BoydCover.Progressions
+import BoydCover.Valued
 
 #print axioms CubicThue.classify_cone
 #print axioms CubicThue.solve_one
@@ -110,3 +111,8 @@ import BoydCover.Progressions
 #print axioms CoverPlane.factor_degree
 #print axioms CoverPlane.joint_squares
 #print axioms CoverPlane.progressions
+#print axioms CoverPlane.Rigid.unramified_chart
+#print axioms CoverPlane.Rigid.iff_safe
+#print axioms CoverPlane.Rigid.strict
+#print axioms CoverPlane.Rigid.exact_parameter
+#print axioms CoverPlane.Rigid.exact_square

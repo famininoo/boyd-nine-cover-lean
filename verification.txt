@@ -104,9 +104,14 @@ Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
 'CoverPlane.factor_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CoverPlane.joint_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CoverPlane.progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Rigid.unramified_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Rigid.iff_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Rigid.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Rigid.exact_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Rigid.exact_square' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Imported BoydCover, 103 targets
-Reachable declarations 71598, including 1311 in the application namespaces
+Imported BoydCover, 108 targets
+Reachable declarations 71685, including 1343 in the application namespaces
 Reachable axioms [Quot.sound, Classical.choice, propext]
 PASS CubicThue.classify_cone
 PASS CubicThue.solve_one
@@ -211,6 +216,11 @@ PASS CoverPlane.independent_moves
 PASS CoverPlane.factor_degree
 PASS CoverPlane.joint_squares
 PASS CoverPlane.progressions
+PASS CoverPlane.Rigid.unramified_chart
+PASS CoverPlane.Rigid.iff_safe
+PASS CoverPlane.Rigid.strict
+PASS CoverPlane.Rigid.exact_parameter
+PASS CoverPlane.Rigid.exact_square
 All selected proofs replayed in the fresh Lean kernel.
 
 SHA-256 digests of Lean files
@@ -260,6 +270,7 @@ ece3e38d603728699629c077995468cc5529abaf6b72f35158a5b9cdc63e181d  BoydCover/Loca
 9c7a991f6f42ab8233ed59d913a9bb447400219b5c1bc477f8fdaea77af7505c  BoydCover/MarkedField.lean
 04d6984313b6d57bcd51f71d404f83a9424d0d05fac8b50d587dd668f40f2ff4  BoydCover/Motion.lean
 d447f9c5e03f287ff58620e963f767434565f69f6f585a4d92b507fac4a6576f  BoydCover/MultiField.lean
+5a96bcd727f8503e931b8880fcabff6baf8f1b2c5bc70ac834fc0dbfbc6ad23b  BoydCover/Necessary.lean
 77b1fcab8208836ad7ae48bdfc0c2d8f70590207ba4a4644b621dc41e99d8000  BoydCover/Normalize.lean
 2d92722b18c6158ba33d22c16cdaec5b4c63a6d663218885ae6d3d5b64658e34  BoydCover/Normalized.lean
 a0a59f50415f6b014626924abb34fb252a5ad6b05d3b4ff8c43dfb5728d37879  BoydCover/Octic.lean
@@ -277,6 +288,7 @@ f476c22a78b5a843d6316f9f00af1474b4162c9bd0ebd2ab2067b27f14989370  BoydCover/Rank
 2362ff9535b75bd35dca36495316415756116c62772c1b9359dd53c8c2d3e74a  BoydCover/RankTwo.lean
 6cb0d5ee2179d040ded74d8b967a5a1f10f21f86ce6d4068705da75a0f218952  BoydCover/Rational.lean
 dda537e7204219a19f4a317be456e8a0702b7afd7b5f87081362efc8c2b9434a  BoydCover/RealPlace.lean
+01e88f373571f829b418a282fad5aa96d0d9d03525e7472e60f135d1cccfa436  BoydCover/ResidueBound.lean
 878ef74b1d8a84a57cace1234ff5764ffdce303ce692db1a5b35ef022d340ed0  BoydCover/RightTriangle.lean
 1e43eb9d3348b8fef005391fe652dfeb89a97a9b3ab923086877569742c9bfa2  BoydCover/RootSets.lean
 4b72310e3d5d9743d278482d18f33c3e50d2a56c8c58ea1c5828f8fa0cadf557  BoydCover/ScalarTower.lean
@@ -294,10 +306,12 @@ d6f59189e0f2c53c7522c3705010bf0a182ce2e7a959bbb921765f782fdb2ab1  BoydCover/Symb
 9f2469f30160566dfecf9e7914525a282a5ead6484d838fbb2573e509338917a  BoydCover/ThueCertificate.lean
 290774f6623f09474b533842ac62dc12ca8d2d7d2de752f81c84a84dbe271938  BoydCover/Transfer.lean
 8a969c701323309d2915bd5cd6e1af98a09cd709671dbb9e97a839452fc5cbef  BoydCover/Triples.lean
+b4f5c36f24457e4a467310cafe84ff34a1e3b55d59e0571a28529f9b0f9e66d3  BoydCover/UnramifiedTest.lean
 3f56b4f707231373db5ad6f7d76ea26614235de005de63fde471804009b5b740  BoydCover/Valuation.lean
+9b3adb1433d69dd7d4ffcec950c41e1ed25222bfb48382887d27333321091e68  BoydCover/Valued.lean
 1bb1660138c3ae1c9f0ad571e2ec464c458701a294226f4b43ecebdd85b4c535  BoydCover/WideClass.lean
 394e21b9164f989c90923e55b2fb537e0073e0d0905a7582470a821f44eb5f1a  BoydCover/WideNorm.lean
 9cc8192dbd2ddc121bae4078764b1e66c0962621b649ec73cbe4245c9caf1615  BoydCover/WideSplit.lean
 42853ebd3ca5dc9b677508031b9a3097b49f8bd17b756bd4e00377a200e06fc3  BoydCover/Wild.lean
-1ad9e0aa605703ee42d1b6d340b3e28e1c4dd4ba8fa180e6d4a50387aa76b882  BoydCover.lean
+a688ae4deadbeee17160f776cedc4e971f0fe66c8f033ce0ed34b8b317a0a1c1  BoydCover.lean
 6757176a6bf2b5b9827f694bc3a8e9b5df55b1a3ea7352b5a3abcda39edb8749  Verify.lean

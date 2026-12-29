@@ -101,3 +101,8 @@ CoverPlane.independent_moves
 CoverPlane.factor_degree
 CoverPlane.joint_squares
 CoverPlane.progressions
+CoverPlane.Rigid.unramified_chart
+CoverPlane.Rigid.iff_safe
+CoverPlane.Rigid.strict
+CoverPlane.Rigid.exact_parameter
+CoverPlane.Rigid.exact_square
