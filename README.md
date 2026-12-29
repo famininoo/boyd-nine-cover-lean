@@ -14,9 +14,26 @@ $$
 
 Consequently $P_{k^2}$ is irreducible for every integer $k$ outside $0,\pm4,\pm5,\pm32$. The proof constructs the twelve lines of an affine plane directly on the roots. It excludes quadratic, cubic and quartic factors without a search over coefficients. See [the Lean statement](BoydCover/IntegralOrbit.lean) and [the proof](PLANE.md).
 
+## Elementary abelian extensions over the full coordinate field
+
+The complete criterion for a root over $\mathbb Q_3$ at an integral parameter is
+
+$$
+m\equiv25\pmod{27},\quad 27\pmod{243},\quad
+0\ \text{or}\ 1458\pmod{2187},
+$$
+
+where the conditions are alternatives. Remove $-964467,-2646,-2,0,25,27,1024$. For each remaining integer take the compositum $B$ of the four marked fields described below. The splitting field of $P_m$ over $B$ has group $(\mathbb Z/3)^2$. It is unramified everywhere and splits at the primes above three. The local claims are given in Lean by their absolute inertia and decomposition implications.
+
+The [rank-two proof and scope](RANK-TWO.md), [unified theorem](BoydCover/EveryChart.lean) and [base-change note](TOWERS.md) give the details. The class group and higher division field consequences are written arguments. The abstract scalar base-change theorem in Lean has explicit representation hypotheses.
+
 ## Galois action and twist
 
 For every nonsingular integral parameter the four directions are a single Galois orbit. In the irreducible case the Galois action on the nine roots is **doubly transitive**. At the six regular exceptional integers the factorization is a rational linear factor times an irreducible octic. The [extended proof guide](EXTENSIONS.md) also describes the bijection to the three-division coordinates, the exact discriminant square class on each direction, the map to the ABLR model and the integral Milnor symbol identity. The last two finite-group comparison statements have explicit input hypotheses.
+
+## Cyclic cubic extensions of octic fields
+
+For every integer $m\equiv25\bmod27$ other than $-2,25,1024$, take any root $y$ of $y^4-6y^2+(8-m)y-3$ and either choice of $b^2=(y-1)(y+3)$. The field $\mathbb Q(y,b)$ has degree eight. Adjoining a root of $Z^3-3Z=3/y-1$ gives a cyclic cubic extension unramified everywhere and split at three. See [the proof and written class-group consequence](FIELDS.md), [the precise hypotheses and automorphism statements](BoydCover/FibreFields.lean), and [the explicit coordinate field](BoydCover/MarkedField.lean).
 
 ## Further results
 

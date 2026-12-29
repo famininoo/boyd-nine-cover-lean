@@ -4,6 +4,7 @@ import BoydCover.LocalGlobal
 import BoydCover.AxisDegree
 import BoydCover.Symbol
 import BoydCover.Projective
+import BoydCover.ScalarTower
 
 #print axioms CubicThue.classify_cone
 #print axioms CubicThue.solve_one
@@ -65,3 +66,35 @@ import BoydCover.Projective
 #print axioms MahlerTwist.symbol_pullback
 #print axioms AffineComparison.unique_up_to_sign
 #print axioms AffineComparison.same_fixed_sets
+#print axioms CoverPlane.Triple.cycle
+#print axioms CoverPlane.Triple.line_irreducible
+#print axioms CoverPlane.Triple.extension_degree
+#print axioms CoverPlane.Triple.galois
+#print axioms CoverPlane.Triple.cyclic_group
+#print axioms CoverPlane.Triple.oriented_degree
+#print axioms CoverPlane.Triple.quartic_field
+#print axioms CoverPlane.Triple.torsion_field
+#print axioms CoverPlane.Triple.twist_point
+#print axioms CoverPlane.Triple.inertia_fixes
+#print axioms CoverPlane.Triple.decomp_fixes
+#print axioms CoverPlane.octic_family
+#print axioms CoverPlane.exists_family
+#print axioms CoverPlane.over_all_transitive
+#print axioms CoverPlane.all_degree
+#print axioms CoverPlane.all_galois
+#print axioms CoverPlane.all_finite
+#print axioms CoverPlane.all_inertia
+#print axioms CoverPlane.all_decomp
+#print axioms CoverPlane.exponent_three
+#print axioms CoverPlane.not_cyclic
+#print axioms CoverPlane.rank_two
+#print axioms CoverPlane.compositum
+#print axioms CoverPlane.full_splitting
+#print axioms CoverPlane.two_fields
+#print axioms LocalNine.at_three
+#print axioms LocalNine.at_three_integer
+#print axioms CoverPlane.decomp_root
+#print axioms CoverPlane.all_decomp_general
+#print axioms CoverPlane.all_classes
+#print axioms CoverPlane.central_degree
+#print axioms CoverPlane.tower_degree

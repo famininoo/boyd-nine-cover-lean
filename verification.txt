@@ -61,9 +61,41 @@ Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
 'MahlerTwist.symbol_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AffineComparison.unique_up_to_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AffineComparison.same_fixed_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.line_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.extension_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.galois' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.cyclic_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.oriented_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.quartic_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.torsion_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.twist_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.inertia_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.Triple.decomp_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.octic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.exists_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.over_all_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_galois' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.exponent_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.not_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.compositum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.full_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.two_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalNine.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalNine.at_three_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.decomp_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_decomp_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.all_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.central_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPlane.tower_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Imported BoydCover, 60 targets
-Reachable declarations 69844, including 967 in the application namespaces
+Imported BoydCover, 92 targets
+Reachable declarations 71524, including 1244 in the application namespaces
 Reachable axioms [Quot.sound, Classical.choice, propext]
 PASS CubicThue.classify_cone
 PASS CubicThue.solve_one
@@ -125,11 +157,46 @@ PASS MahlerTwist.Good.to_ablr
 PASS MahlerTwist.symbol_pullback
 PASS AffineComparison.unique_up_to_sign
 PASS AffineComparison.same_fixed_sets
+PASS CoverPlane.Triple.cycle
+PASS CoverPlane.Triple.line_irreducible
+PASS CoverPlane.Triple.extension_degree
+PASS CoverPlane.Triple.galois
+PASS CoverPlane.Triple.cyclic_group
+PASS CoverPlane.Triple.oriented_degree
+PASS CoverPlane.Triple.quartic_field
+PASS CoverPlane.Triple.torsion_field
+PASS CoverPlane.Triple.twist_point
+PASS CoverPlane.Triple.inertia_fixes
+PASS CoverPlane.Triple.decomp_fixes
+PASS CoverPlane.octic_family
+PASS CoverPlane.exists_family
+PASS CoverPlane.over_all_transitive
+PASS CoverPlane.all_degree
+PASS CoverPlane.all_galois
+PASS CoverPlane.all_finite
+PASS CoverPlane.all_inertia
+PASS CoverPlane.all_decomp
+PASS CoverPlane.exponent_three
+PASS CoverPlane.not_cyclic
+PASS CoverPlane.rank_two
+PASS CoverPlane.compositum
+PASS CoverPlane.full_splitting
+PASS CoverPlane.two_fields
+PASS LocalNine.at_three
+PASS LocalNine.at_three_integer
+PASS CoverPlane.decomp_root
+PASS CoverPlane.all_decomp_general
+PASS CoverPlane.all_classes
+PASS CoverPlane.central_degree
+PASS CoverPlane.tower_degree
 All selected proofs replayed in the fresh Lean kernel.
 
 SHA-256 digests of Lean files
 
+3023988ecbcc31da70996a7ffaf1d91e6aeb3ec857dc5ba4de11ef0be7c63ff4  BoydCover/AllDirections.lean
 106f2a62a715476065c0f79ca6106ccad44db98d6f27d84f88949336754ba744  BoydCover/Arch.lean
+18a734cf3022858a1c44480cdaa50cd6652012f984033a0656c2bdfe83f3665a  BoydCover/AtThree.lean
+ad28bb2d8def211a49e27d7b6f540fbc905c54c9e7c1bc78c6acb51c684c45ed  BoydCover/AwayThree.lean
 d08e10807c05456600d9fd603d5e93cfbacadd9318db1eac589aae5f4156256f  BoydCover/Axis.lean
 8ea74246fb5c8ba051cf8f921816a6ce3ad146a3a8fdf565ba2d1430096982ea  BoydCover/AxisDegree.lean
 8dfee6e9b018747d6e20d1c64a0775de34c966bda6f77337a8b2cea71a6afbc0  BoydCover/BelyiCertificate.lean
@@ -137,42 +204,60 @@ ea2bb364e84269d48aacd6a6aeba944369581d28849b21e48d28ff8185f60d63  BoydCover/Bely
 9d1a0c1f3d1e7c8cf6d996ccc55c0c7fe5f4d71b2ee7220ed92ad6572fb2e1cc  BoydCover/BelyiParameters.lean
 4644024c8281ad5ef4ad97b8203e4bd5c1c26f75a597d9d1d70d82ab9c8676fd  BoydCover/BoydIdentity.lean
 2d62b3b794da104a23aba54a35c27c9ff6468ebbdaedf9cb2e616ef840cd5b81  BoydCover/BoydK2.lean
+f4e7cedc957b3ff7bbb59631752bbe5818685cb2b5d934f76314093372ef34d1  BoydCover/CauchyPlane.lean
+d1f9a66f6f2f984cc6fd61dd23f3ae08850cf376d4a414d2a5e0466f86a2315f  BoydCover/Central.lean
 55debe593c211ce3eaa57e140a0cc7df93a00dccc535381e0af4b25469d7afe1  BoydCover/Classification.lean
+37ce851bebc5373f070adfa5e0f1d85b1662ef7c834a331d7fccebcc8502e612  BoydCover/Compositum.lean
 f2aa29303b771e1c51184feb62732d6d746a35b1ac87e9ecef9caf3f5b8e1dc1  BoydCover/Conic.lean
 921a240112a7cf81e4236377f09794df79bf6e984b9e43323767e97a236de987  BoydCover/Cubic.lean
 121835e2832013d2302e02ccb86f0e75ffec6b0863a250f09c76dbc908ab167b  BoydCover/CubRes.lean
 619b1f54ed268877c6de991e369a3681307b8b91bf7f31775d8ebf996993f98d  BoydCover/CycleBridge.lean
+44a40f2ef965759a8cca638f74a92484b64c122449cf94cb8e3c08e5c9893208  BoydCover/Cyclic.lean
 d226a20760308583c640eae14b3a99f8448bbdc590de14a592fbbd5e7d07b7d9  BoydCover/Cyclo.lean
 699958104fe24b2329678b6a6c7446c32b4048a403a50f2a7ce687b48e4f0324  BoydCover/Direction.lean
 7bef654c209859ce678fc1517998dfdd3b63f1a28deb059c796f2632c0bd6cc8  BoydCover/Directions.lean
 8ca05348c6aea7a1e07b779919bf326b49aebac20f66bc699b4ad4847627ab65  BoydCover/Double.lean
+4cc1e1566ff7e5f7dd7b4b620ffebb396f9131fcd9c4eb5afced7a4c9eb69688  BoydCover/EveryChart.lean
+0aac72cc891e4a6d313007cb93e087a423fb23b1670e924cc7dbf33388b322a7  BoydCover/FibreFields.lean
 27a2437661dcad3a9ea0945582b841c9264f732f4a2b09a9a4ab10a53c5f516b  BoydCover/Flags.lean
+575ed654af8e0e5bc3d4617742ebfed2629fe25239ba7939d3fff0a7a9030d59  BoydCover/FullDegree.lean
+58cf9dce8d4412751eeec830f59f72273888d9b7cb98ee456fe567f9efab4b46  BoydCover/FullLocal.lean
 f7f4a65200790619f78db76fc186f2d97834626a6b4ea1b5a65640d2ba6c20f7  BoydCover/Grid.lean
 3f863f1ad543b4bc442baf29fd18e2ba0468095b33c837c5d67c372578f9dc6d  BoydCover/Hensel25.lean
 c3cea990d644b9a50b79c3b3ff4e69b87447318911e91dbf3fa366c6ea6ff0a5  BoydCover/Incidence.lean
 d5edce655ee31c01e521b9e4fe28c036eab3ca6271673e2fdaae8218f88f1277  BoydCover/IntegralOrbit.lean
 dad6bf7caa52a4ddaa26e5952a1663d7082f084c6526a340a30a4bfade3720cc  BoydCover/Isogeny.lean
 548bd0c94a6418c8a1aa11989fb1cb6ae78f94e0ba60a23df4059e32517e3444  BoydCover/Laurent.lean
+ea7d1fca0d4898068b2c38ce0ce06520da5a18473930fc4363210b89348c103d  BoydCover/Lift27.lean
+76308f02e02da0e746b796746325ad4e9e89f5fe3b27250c935162c4ba1e3bf6  BoydCover/Lift729.lean
 c3784eb1f6adc25029cba8e5c9e0af02faaa00f86864663ce9aad8b13b98403e  BoydCover/LinePoint.lean
 77f4d966b0fbdf411954f408f15ffccc74360e2393938c4bd1a6d194cbd875e4  BoydCover/Local25.lean
 ece3e38d603728699629c077995468cc5529abaf6b72f35158a5b9cdc63e181d  BoydCover/LocalGlobal.lean
+79e5685c55af42fbe6b1adc73fd2b0a12f91f6ed7f1faa82f97428cf6844eb25  BoydCover/LocalList.lean
+9c7a991f6f42ab8233ed59d913a9bb447400219b5c1bc477f8fdaea77af7505c  BoydCover/MarkedField.lean
 04d6984313b6d57bcd51f71d404f83a9424d0d05fac8b50d587dd668f40f2ff4  BoydCover/Motion.lean
 77b1fcab8208836ad7ae48bdfc0c2d8f70590207ba4a4644b621dc41e99d8000  BoydCover/Normalize.lean
 2d92722b18c6158ba33d22c16cdaec5b4c63a6d663218885ae6d3d5b64658e34  BoydCover/Normalized.lean
 a0a59f50415f6b014626924abb34fb252a5ad6b05d3b4ff8c43dfb5728d37879  BoydCover/Octic.lean
+d190d0ee5329b71958eb2bc2bb5478dbf8c3b5d801f42ff3b38e2561c6ac7cf8  BoydCover/OcticField.lean
 5055136eb13dd3406206114c4dbc21659b5b0e90455eb506dd203cf8f43e1eec  BoydCover/Orbit.lean
+f7bf6c9890af0553ccd8ff0eaafc5c0ea60918ad9c2e11b170007ea2ade0263a  BoydCover/Oriented.lean
 5e626546c2a71954f97753d0049b4d2539ca42f51418f24f8e74e89daa824849  BoydCover/Pell.lean
 49b20c107bcf49af588cd66453769ee235e36f1350a1c0ab4cadef94d8d1d8bd  BoydCover/Plane.lean
 5b96d6d420d0f13e36acf1da927e1a7212d76a357d3294f3394bdad4ae6f32b5  BoydCover/Projective.lean
 1d6835d8ed73e6ebb0ff8fb5410a0a0ee23c6dd93f4e3abcb3dea53315a610e6  BoydCover/Quartic.lean
 5320766083db10485c0568529582410e881f24683398994c3d208a0a3a0daf34  BoydCover/Quotient.lean
 f476c22a78b5a843d6316f9f00af1474b4162c9bd0ebd2ab2067b27f14989370  BoydCover/Rank.lean
+2362ff9535b75bd35dca36495316415756116c62772c1b9359dd53c8c2d3e74a  BoydCover/RankTwo.lean
 6cb0d5ee2179d040ded74d8b967a5a1f10f21f86ce6d4068705da75a0f218952  BoydCover/Rational.lean
+dda537e7204219a19f4a317be456e8a0702b7afd7b5f87081362efc8c2b9434a  BoydCover/RealPlace.lean
 878ef74b1d8a84a57cace1234ff5764ffdce303ce692db1a5b35ef022d340ed0  BoydCover/RightTriangle.lean
 1e43eb9d3348b8fef005391fe652dfeb89a97a9b3ab923086877569742c9bfa2  BoydCover/RootSets.lean
+4b72310e3d5d9743d278482d18f33c3e50d2a56c8c58ea1c5828f8fa0cadf557  BoydCover/ScalarTower.lean
 31797a63d478e1f5592f65a64413438d4248a86d9d4d3768362705774b6d1b69  BoydCover/Scale.lean
 4f74547ece29bcfdb4138d27f1ccc51724c06243a19c390a4b04c61c2ba7bc60  BoydCover/Score.lean
 a966208b183be0b4ff8d1027a7caf556cf1db11868860ec0a42a1a5617223c51  BoydCover/Small.lean
+0b54985365d6ed34f4e7bace841f5faea140cbc3870913a7ef62cc968f04d06e  BoydCover/SmallTranslation.lean
 eef1e9d27168f924d335ac49460e155a6e5b873a2a50e8c666fc33688a5cf3b2  BoydCover/SolvedOne.lean
 6ce4327db678479f3b7619d102384c84ad3652d055ddaaf834207d348d8e0804  BoydCover/SolvedThree.lean
 e44b4e8ceed7402e0ca3c09a72f94da4c0c2de937d365587c9a46732da5ca49e  BoydCover/Split.lean
@@ -181,8 +266,10 @@ d3d5732815b9af0e1904bf779f50eb862a05e88b9357c969ca664fcdb0d7afb4  BoydCover/Stab
 d6f59189e0f2c53c7522c3705010bf0a182ce2e7a959bbb921765f782fdb2ab1  BoydCover/Symbol.lean
 9f2469f30160566dfecf9e7914525a282a5ead6484d838fbb2573e509338917a  BoydCover/ThueCertificate.lean
 290774f6623f09474b533842ac62dc12ca8d2d7d2de752f81c84a84dbe271938  BoydCover/Transfer.lean
+8a969c701323309d2915bd5cd6e1af98a09cd709671dbb9e97a839452fc5cbef  BoydCover/Triples.lean
+3f56b4f707231373db5ad6f7d76ea26614235de005de63fde471804009b5b740  BoydCover/Valuation.lean
 1bb1660138c3ae1c9f0ad571e2ec464c458701a294226f4b43ecebdd85b4c535  BoydCover/WideClass.lean
 394e21b9164f989c90923e55b2fb537e0073e0d0905a7582470a821f44eb5f1a  BoydCover/WideNorm.lean
 9cc8192dbd2ddc121bae4078764b1e66c0962621b649ec73cbe4245c9caf1615  BoydCover/WideSplit.lean
-cdaf3a0f27068cf600ef2d3aa4b8b24ab7faecdb8766ecc25446ec65f8cd446c  BoydCover.lean
+91a95f9d04168f1e646a11afa2f918f9b933e8f524b27129654c054839d86fe7  BoydCover.lean
 6757176a6bf2b5b9827f694bc3a8e9b5df55b1a3ea7352b5a3abcda39edb8749  Verify.lean
